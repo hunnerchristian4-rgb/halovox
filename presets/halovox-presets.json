@@ -1,0 +1,6726 @@
+{
+ "version": "3.0.0",
+ "count": 240,
+ "presets": [
+  {
+   "name": "MELODIC C Major",
+   "style": "MELODIC",
+   "key": "C",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.85,
+    "graillon_formant": 0,
+    "comp_ratio": 4,
+    "sat_drive": 0.25,
+    "reverb_wet": 0.22,
+    "delay_mix": 0.12,
+    "air_db": 3
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "MELODIC C Natural Minor",
+   "style": "MELODIC",
+   "key": "C",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.85,
+    "graillon_formant": 0,
+    "comp_ratio": 4,
+    "sat_drive": 0.25,
+    "reverb_wet": 0.22,
+    "delay_mix": 0.12,
+    "air_db": 3
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "MELODIC C# Major",
+   "style": "MELODIC",
+   "key": "C#",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.85,
+    "graillon_formant": 0,
+    "comp_ratio": 4,
+    "sat_drive": 0.25,
+    "reverb_wet": 0.22,
+    "delay_mix": 0.12,
+    "air_db": 3
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "MELODIC C# Natural Minor",
+   "style": "MELODIC",
+   "key": "C#",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.85,
+    "graillon_formant": 0,
+    "comp_ratio": 4,
+    "sat_drive": 0.25,
+    "reverb_wet": 0.22,
+    "delay_mix": 0.12,
+    "air_db": 3
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "MELODIC D Major",
+   "style": "MELODIC",
+   "key": "D",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.85,
+    "graillon_formant": 0,
+    "comp_ratio": 4,
+    "sat_drive": 0.25,
+    "reverb_wet": 0.22,
+    "delay_mix": 0.12,
+    "air_db": 3
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "MELODIC D Natural Minor",
+   "style": "MELODIC",
+   "key": "D",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.85,
+    "graillon_formant": 0,
+    "comp_ratio": 4,
+    "sat_drive": 0.25,
+    "reverb_wet": 0.22,
+    "delay_mix": 0.12,
+    "air_db": 3
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "MELODIC D# Major",
+   "style": "MELODIC",
+   "key": "D#",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.85,
+    "graillon_formant": 0,
+    "comp_ratio": 4,
+    "sat_drive": 0.25,
+    "reverb_wet": 0.22,
+    "delay_mix": 0.12,
+    "air_db": 3
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "MELODIC D# Natural Minor",
+   "style": "MELODIC",
+   "key": "D#",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.85,
+    "graillon_formant": 0,
+    "comp_ratio": 4,
+    "sat_drive": 0.25,
+    "reverb_wet": 0.22,
+    "delay_mix": 0.12,
+    "air_db": 3
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "MELODIC E Major",
+   "style": "MELODIC",
+   "key": "E",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.85,
+    "graillon_formant": 0,
+    "comp_ratio": 4,
+    "sat_drive": 0.25,
+    "reverb_wet": 0.22,
+    "delay_mix": 0.12,
+    "air_db": 3
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "MELODIC E Natural Minor",
+   "style": "MELODIC",
+   "key": "E",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.85,
+    "graillon_formant": 0,
+    "comp_ratio": 4,
+    "sat_drive": 0.25,
+    "reverb_wet": 0.22,
+    "delay_mix": 0.12,
+    "air_db": 3
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "MELODIC F Major",
+   "style": "MELODIC",
+   "key": "F",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.85,
+    "graillon_formant": 0,
+    "comp_ratio": 4,
+    "sat_drive": 0.25,
+    "reverb_wet": 0.22,
+    "delay_mix": 0.12,
+    "air_db": 3
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "MELODIC F Natural Minor",
+   "style": "MELODIC",
+   "key": "F",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.85,
+    "graillon_formant": 0,
+    "comp_ratio": 4,
+    "sat_drive": 0.25,
+    "reverb_wet": 0.22,
+    "delay_mix": 0.12,
+    "air_db": 3
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "MELODIC F# Major",
+   "style": "MELODIC",
+   "key": "F#",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.85,
+    "graillon_formant": 0,
+    "comp_ratio": 4,
+    "sat_drive": 0.25,
+    "reverb_wet": 0.22,
+    "delay_mix": 0.12,
+    "air_db": 3
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "MELODIC F# Natural Minor",
+   "style": "MELODIC",
+   "key": "F#",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.85,
+    "graillon_formant": 0,
+    "comp_ratio": 4,
+    "sat_drive": 0.25,
+    "reverb_wet": 0.22,
+    "delay_mix": 0.12,
+    "air_db": 3
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "MELODIC G Major",
+   "style": "MELODIC",
+   "key": "G",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.85,
+    "graillon_formant": 0,
+    "comp_ratio": 4,
+    "sat_drive": 0.25,
+    "reverb_wet": 0.22,
+    "delay_mix": 0.12,
+    "air_db": 3
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "MELODIC G Natural Minor",
+   "style": "MELODIC",
+   "key": "G",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.85,
+    "graillon_formant": 0,
+    "comp_ratio": 4,
+    "sat_drive": 0.25,
+    "reverb_wet": 0.22,
+    "delay_mix": 0.12,
+    "air_db": 3
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "MELODIC G# Major",
+   "style": "MELODIC",
+   "key": "G#",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.85,
+    "graillon_formant": 0,
+    "comp_ratio": 4,
+    "sat_drive": 0.25,
+    "reverb_wet": 0.22,
+    "delay_mix": 0.12,
+    "air_db": 3
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "MELODIC G# Natural Minor",
+   "style": "MELODIC",
+   "key": "G#",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.85,
+    "graillon_formant": 0,
+    "comp_ratio": 4,
+    "sat_drive": 0.25,
+    "reverb_wet": 0.22,
+    "delay_mix": 0.12,
+    "air_db": 3
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "MELODIC A Major",
+   "style": "MELODIC",
+   "key": "A",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.85,
+    "graillon_formant": 0,
+    "comp_ratio": 4,
+    "sat_drive": 0.25,
+    "reverb_wet": 0.22,
+    "delay_mix": 0.12,
+    "air_db": 3
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "MELODIC A Natural Minor",
+   "style": "MELODIC",
+   "key": "A",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.85,
+    "graillon_formant": 0,
+    "comp_ratio": 4,
+    "sat_drive": 0.25,
+    "reverb_wet": 0.22,
+    "delay_mix": 0.12,
+    "air_db": 3
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "MELODIC A# Major",
+   "style": "MELODIC",
+   "key": "A#",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.85,
+    "graillon_formant": 0,
+    "comp_ratio": 4,
+    "sat_drive": 0.25,
+    "reverb_wet": 0.22,
+    "delay_mix": 0.12,
+    "air_db": 3
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "MELODIC A# Natural Minor",
+   "style": "MELODIC",
+   "key": "A#",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.85,
+    "graillon_formant": 0,
+    "comp_ratio": 4,
+    "sat_drive": 0.25,
+    "reverb_wet": 0.22,
+    "delay_mix": 0.12,
+    "air_db": 3
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "MELODIC B Major",
+   "style": "MELODIC",
+   "key": "B",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.85,
+    "graillon_formant": 0,
+    "comp_ratio": 4,
+    "sat_drive": 0.25,
+    "reverb_wet": 0.22,
+    "delay_mix": 0.12,
+    "air_db": 3
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "MELODIC B Natural Minor",
+   "style": "MELODIC",
+   "key": "B",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.85,
+    "graillon_formant": 0,
+    "comp_ratio": 4,
+    "sat_drive": 0.25,
+    "reverb_wet": 0.22,
+    "delay_mix": 0.12,
+    "air_db": 3
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "PLUTO C Major",
+   "style": "PLUTO",
+   "key": "C",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.0,
+    "graillon_formant": 2,
+    "comp_ratio": 6,
+    "sat_drive": 0.4,
+    "reverb_wet": 0.3,
+    "delay_mix": 0.18,
+    "air_db": 4
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "PLUTO C Natural Minor",
+   "style": "PLUTO",
+   "key": "C",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.0,
+    "graillon_formant": 2,
+    "comp_ratio": 6,
+    "sat_drive": 0.4,
+    "reverb_wet": 0.3,
+    "delay_mix": 0.18,
+    "air_db": 4
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "PLUTO C# Major",
+   "style": "PLUTO",
+   "key": "C#",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.0,
+    "graillon_formant": 2,
+    "comp_ratio": 6,
+    "sat_drive": 0.4,
+    "reverb_wet": 0.3,
+    "delay_mix": 0.18,
+    "air_db": 4
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "PLUTO C# Natural Minor",
+   "style": "PLUTO",
+   "key": "C#",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.0,
+    "graillon_formant": 2,
+    "comp_ratio": 6,
+    "sat_drive": 0.4,
+    "reverb_wet": 0.3,
+    "delay_mix": 0.18,
+    "air_db": 4
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "PLUTO D Major",
+   "style": "PLUTO",
+   "key": "D",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.0,
+    "graillon_formant": 2,
+    "comp_ratio": 6,
+    "sat_drive": 0.4,
+    "reverb_wet": 0.3,
+    "delay_mix": 0.18,
+    "air_db": 4
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "PLUTO D Natural Minor",
+   "style": "PLUTO",
+   "key": "D",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.0,
+    "graillon_formant": 2,
+    "comp_ratio": 6,
+    "sat_drive": 0.4,
+    "reverb_wet": 0.3,
+    "delay_mix": 0.18,
+    "air_db": 4
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "PLUTO D# Major",
+   "style": "PLUTO",
+   "key": "D#",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.0,
+    "graillon_formant": 2,
+    "comp_ratio": 6,
+    "sat_drive": 0.4,
+    "reverb_wet": 0.3,
+    "delay_mix": 0.18,
+    "air_db": 4
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "PLUTO D# Natural Minor",
+   "style": "PLUTO",
+   "key": "D#",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.0,
+    "graillon_formant": 2,
+    "comp_ratio": 6,
+    "sat_drive": 0.4,
+    "reverb_wet": 0.3,
+    "delay_mix": 0.18,
+    "air_db": 4
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "PLUTO E Major",
+   "style": "PLUTO",
+   "key": "E",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.0,
+    "graillon_formant": 2,
+    "comp_ratio": 6,
+    "sat_drive": 0.4,
+    "reverb_wet": 0.3,
+    "delay_mix": 0.18,
+    "air_db": 4
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "PLUTO E Natural Minor",
+   "style": "PLUTO",
+   "key": "E",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.0,
+    "graillon_formant": 2,
+    "comp_ratio": 6,
+    "sat_drive": 0.4,
+    "reverb_wet": 0.3,
+    "delay_mix": 0.18,
+    "air_db": 4
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "PLUTO F Major",
+   "style": "PLUTO",
+   "key": "F",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.0,
+    "graillon_formant": 2,
+    "comp_ratio": 6,
+    "sat_drive": 0.4,
+    "reverb_wet": 0.3,
+    "delay_mix": 0.18,
+    "air_db": 4
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "PLUTO F Natural Minor",
+   "style": "PLUTO",
+   "key": "F",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.0,
+    "graillon_formant": 2,
+    "comp_ratio": 6,
+    "sat_drive": 0.4,
+    "reverb_wet": 0.3,
+    "delay_mix": 0.18,
+    "air_db": 4
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "PLUTO F# Major",
+   "style": "PLUTO",
+   "key": "F#",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.0,
+    "graillon_formant": 2,
+    "comp_ratio": 6,
+    "sat_drive": 0.4,
+    "reverb_wet": 0.3,
+    "delay_mix": 0.18,
+    "air_db": 4
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "PLUTO F# Natural Minor",
+   "style": "PLUTO",
+   "key": "F#",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.0,
+    "graillon_formant": 2,
+    "comp_ratio": 6,
+    "sat_drive": 0.4,
+    "reverb_wet": 0.3,
+    "delay_mix": 0.18,
+    "air_db": 4
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "PLUTO G Major",
+   "style": "PLUTO",
+   "key": "G",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.0,
+    "graillon_formant": 2,
+    "comp_ratio": 6,
+    "sat_drive": 0.4,
+    "reverb_wet": 0.3,
+    "delay_mix": 0.18,
+    "air_db": 4
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "PLUTO G Natural Minor",
+   "style": "PLUTO",
+   "key": "G",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.0,
+    "graillon_formant": 2,
+    "comp_ratio": 6,
+    "sat_drive": 0.4,
+    "reverb_wet": 0.3,
+    "delay_mix": 0.18,
+    "air_db": 4
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "PLUTO G# Major",
+   "style": "PLUTO",
+   "key": "G#",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.0,
+    "graillon_formant": 2,
+    "comp_ratio": 6,
+    "sat_drive": 0.4,
+    "reverb_wet": 0.3,
+    "delay_mix": 0.18,
+    "air_db": 4
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "PLUTO G# Natural Minor",
+   "style": "PLUTO",
+   "key": "G#",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.0,
+    "graillon_formant": 2,
+    "comp_ratio": 6,
+    "sat_drive": 0.4,
+    "reverb_wet": 0.3,
+    "delay_mix": 0.18,
+    "air_db": 4
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "PLUTO A Major",
+   "style": "PLUTO",
+   "key": "A",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.0,
+    "graillon_formant": 2,
+    "comp_ratio": 6,
+    "sat_drive": 0.4,
+    "reverb_wet": 0.3,
+    "delay_mix": 0.18,
+    "air_db": 4
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "PLUTO A Natural Minor",
+   "style": "PLUTO",
+   "key": "A",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.0,
+    "graillon_formant": 2,
+    "comp_ratio": 6,
+    "sat_drive": 0.4,
+    "reverb_wet": 0.3,
+    "delay_mix": 0.18,
+    "air_db": 4
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "PLUTO A# Major",
+   "style": "PLUTO",
+   "key": "A#",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.0,
+    "graillon_formant": 2,
+    "comp_ratio": 6,
+    "sat_drive": 0.4,
+    "reverb_wet": 0.3,
+    "delay_mix": 0.18,
+    "air_db": 4
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "PLUTO A# Natural Minor",
+   "style": "PLUTO",
+   "key": "A#",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.0,
+    "graillon_formant": 2,
+    "comp_ratio": 6,
+    "sat_drive": 0.4,
+    "reverb_wet": 0.3,
+    "delay_mix": 0.18,
+    "air_db": 4
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "PLUTO B Major",
+   "style": "PLUTO",
+   "key": "B",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.0,
+    "graillon_formant": 2,
+    "comp_ratio": 6,
+    "sat_drive": 0.4,
+    "reverb_wet": 0.3,
+    "delay_mix": 0.18,
+    "air_db": 4
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "PLUTO B Natural Minor",
+   "style": "PLUTO",
+   "key": "B",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.0,
+    "graillon_formant": 2,
+    "comp_ratio": 6,
+    "sat_drive": 0.4,
+    "reverb_wet": 0.3,
+    "delay_mix": 0.18,
+    "air_db": 4
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "STREET C Major",
+   "style": "STREET",
+   "key": "C",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.6,
+    "graillon_formant": -1,
+    "comp_ratio": 8,
+    "sat_drive": 0.55,
+    "reverb_wet": 0.12,
+    "delay_mix": 0.08,
+    "air_db": 2
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "STREET C Natural Minor",
+   "style": "STREET",
+   "key": "C",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.6,
+    "graillon_formant": -1,
+    "comp_ratio": 8,
+    "sat_drive": 0.55,
+    "reverb_wet": 0.12,
+    "delay_mix": 0.08,
+    "air_db": 2
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "STREET C# Major",
+   "style": "STREET",
+   "key": "C#",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.6,
+    "graillon_formant": -1,
+    "comp_ratio": 8,
+    "sat_drive": 0.55,
+    "reverb_wet": 0.12,
+    "delay_mix": 0.08,
+    "air_db": 2
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "STREET C# Natural Minor",
+   "style": "STREET",
+   "key": "C#",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.6,
+    "graillon_formant": -1,
+    "comp_ratio": 8,
+    "sat_drive": 0.55,
+    "reverb_wet": 0.12,
+    "delay_mix": 0.08,
+    "air_db": 2
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "STREET D Major",
+   "style": "STREET",
+   "key": "D",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.6,
+    "graillon_formant": -1,
+    "comp_ratio": 8,
+    "sat_drive": 0.55,
+    "reverb_wet": 0.12,
+    "delay_mix": 0.08,
+    "air_db": 2
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "STREET D Natural Minor",
+   "style": "STREET",
+   "key": "D",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.6,
+    "graillon_formant": -1,
+    "comp_ratio": 8,
+    "sat_drive": 0.55,
+    "reverb_wet": 0.12,
+    "delay_mix": 0.08,
+    "air_db": 2
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "STREET D# Major",
+   "style": "STREET",
+   "key": "D#",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.6,
+    "graillon_formant": -1,
+    "comp_ratio": 8,
+    "sat_drive": 0.55,
+    "reverb_wet": 0.12,
+    "delay_mix": 0.08,
+    "air_db": 2
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "STREET D# Natural Minor",
+   "style": "STREET",
+   "key": "D#",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.6,
+    "graillon_formant": -1,
+    "comp_ratio": 8,
+    "sat_drive": 0.55,
+    "reverb_wet": 0.12,
+    "delay_mix": 0.08,
+    "air_db": 2
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "STREET E Major",
+   "style": "STREET",
+   "key": "E",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.6,
+    "graillon_formant": -1,
+    "comp_ratio": 8,
+    "sat_drive": 0.55,
+    "reverb_wet": 0.12,
+    "delay_mix": 0.08,
+    "air_db": 2
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "STREET E Natural Minor",
+   "style": "STREET",
+   "key": "E",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.6,
+    "graillon_formant": -1,
+    "comp_ratio": 8,
+    "sat_drive": 0.55,
+    "reverb_wet": 0.12,
+    "delay_mix": 0.08,
+    "air_db": 2
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "STREET F Major",
+   "style": "STREET",
+   "key": "F",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.6,
+    "graillon_formant": -1,
+    "comp_ratio": 8,
+    "sat_drive": 0.55,
+    "reverb_wet": 0.12,
+    "delay_mix": 0.08,
+    "air_db": 2
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "STREET F Natural Minor",
+   "style": "STREET",
+   "key": "F",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.6,
+    "graillon_formant": -1,
+    "comp_ratio": 8,
+    "sat_drive": 0.55,
+    "reverb_wet": 0.12,
+    "delay_mix": 0.08,
+    "air_db": 2
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "STREET F# Major",
+   "style": "STREET",
+   "key": "F#",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.6,
+    "graillon_formant": -1,
+    "comp_ratio": 8,
+    "sat_drive": 0.55,
+    "reverb_wet": 0.12,
+    "delay_mix": 0.08,
+    "air_db": 2
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "STREET F# Natural Minor",
+   "style": "STREET",
+   "key": "F#",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.6,
+    "graillon_formant": -1,
+    "comp_ratio": 8,
+    "sat_drive": 0.55,
+    "reverb_wet": 0.12,
+    "delay_mix": 0.08,
+    "air_db": 2
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "STREET G Major",
+   "style": "STREET",
+   "key": "G",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.6,
+    "graillon_formant": -1,
+    "comp_ratio": 8,
+    "sat_drive": 0.55,
+    "reverb_wet": 0.12,
+    "delay_mix": 0.08,
+    "air_db": 2
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "STREET G Natural Minor",
+   "style": "STREET",
+   "key": "G",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.6,
+    "graillon_formant": -1,
+    "comp_ratio": 8,
+    "sat_drive": 0.55,
+    "reverb_wet": 0.12,
+    "delay_mix": 0.08,
+    "air_db": 2
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "STREET G# Major",
+   "style": "STREET",
+   "key": "G#",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.6,
+    "graillon_formant": -1,
+    "comp_ratio": 8,
+    "sat_drive": 0.55,
+    "reverb_wet": 0.12,
+    "delay_mix": 0.08,
+    "air_db": 2
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "STREET G# Natural Minor",
+   "style": "STREET",
+   "key": "G#",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.6,
+    "graillon_formant": -1,
+    "comp_ratio": 8,
+    "sat_drive": 0.55,
+    "reverb_wet": 0.12,
+    "delay_mix": 0.08,
+    "air_db": 2
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "STREET A Major",
+   "style": "STREET",
+   "key": "A",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.6,
+    "graillon_formant": -1,
+    "comp_ratio": 8,
+    "sat_drive": 0.55,
+    "reverb_wet": 0.12,
+    "delay_mix": 0.08,
+    "air_db": 2
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "STREET A Natural Minor",
+   "style": "STREET",
+   "key": "A",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.6,
+    "graillon_formant": -1,
+    "comp_ratio": 8,
+    "sat_drive": 0.55,
+    "reverb_wet": 0.12,
+    "delay_mix": 0.08,
+    "air_db": 2
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "STREET A# Major",
+   "style": "STREET",
+   "key": "A#",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.6,
+    "graillon_formant": -1,
+    "comp_ratio": 8,
+    "sat_drive": 0.55,
+    "reverb_wet": 0.12,
+    "delay_mix": 0.08,
+    "air_db": 2
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "STREET A# Natural Minor",
+   "style": "STREET",
+   "key": "A#",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.6,
+    "graillon_formant": -1,
+    "comp_ratio": 8,
+    "sat_drive": 0.55,
+    "reverb_wet": 0.12,
+    "delay_mix": 0.08,
+    "air_db": 2
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "STREET B Major",
+   "style": "STREET",
+   "key": "B",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.6,
+    "graillon_formant": -1,
+    "comp_ratio": 8,
+    "sat_drive": 0.55,
+    "reverb_wet": 0.12,
+    "delay_mix": 0.08,
+    "air_db": 2
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "STREET B Natural Minor",
+   "style": "STREET",
+   "key": "B",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.6,
+    "graillon_formant": -1,
+    "comp_ratio": 8,
+    "sat_drive": 0.55,
+    "reverb_wet": 0.12,
+    "delay_mix": 0.08,
+    "air_db": 2
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "POPSTAR C Major",
+   "style": "POPSTAR",
+   "key": "C",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.9,
+    "graillon_formant": 1,
+    "comp_ratio": 5,
+    "sat_drive": 0.3,
+    "reverb_wet": 0.25,
+    "delay_mix": 0.15,
+    "air_db": 5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "POPSTAR C Natural Minor",
+   "style": "POPSTAR",
+   "key": "C",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.9,
+    "graillon_formant": 1,
+    "comp_ratio": 5,
+    "sat_drive": 0.3,
+    "reverb_wet": 0.25,
+    "delay_mix": 0.15,
+    "air_db": 5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "POPSTAR C# Major",
+   "style": "POPSTAR",
+   "key": "C#",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.9,
+    "graillon_formant": 1,
+    "comp_ratio": 5,
+    "sat_drive": 0.3,
+    "reverb_wet": 0.25,
+    "delay_mix": 0.15,
+    "air_db": 5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "POPSTAR C# Natural Minor",
+   "style": "POPSTAR",
+   "key": "C#",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.9,
+    "graillon_formant": 1,
+    "comp_ratio": 5,
+    "sat_drive": 0.3,
+    "reverb_wet": 0.25,
+    "delay_mix": 0.15,
+    "air_db": 5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "POPSTAR D Major",
+   "style": "POPSTAR",
+   "key": "D",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.9,
+    "graillon_formant": 1,
+    "comp_ratio": 5,
+    "sat_drive": 0.3,
+    "reverb_wet": 0.25,
+    "delay_mix": 0.15,
+    "air_db": 5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "POPSTAR D Natural Minor",
+   "style": "POPSTAR",
+   "key": "D",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.9,
+    "graillon_formant": 1,
+    "comp_ratio": 5,
+    "sat_drive": 0.3,
+    "reverb_wet": 0.25,
+    "delay_mix": 0.15,
+    "air_db": 5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "POPSTAR D# Major",
+   "style": "POPSTAR",
+   "key": "D#",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.9,
+    "graillon_formant": 1,
+    "comp_ratio": 5,
+    "sat_drive": 0.3,
+    "reverb_wet": 0.25,
+    "delay_mix": 0.15,
+    "air_db": 5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "POPSTAR D# Natural Minor",
+   "style": "POPSTAR",
+   "key": "D#",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.9,
+    "graillon_formant": 1,
+    "comp_ratio": 5,
+    "sat_drive": 0.3,
+    "reverb_wet": 0.25,
+    "delay_mix": 0.15,
+    "air_db": 5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "POPSTAR E Major",
+   "style": "POPSTAR",
+   "key": "E",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.9,
+    "graillon_formant": 1,
+    "comp_ratio": 5,
+    "sat_drive": 0.3,
+    "reverb_wet": 0.25,
+    "delay_mix": 0.15,
+    "air_db": 5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "POPSTAR E Natural Minor",
+   "style": "POPSTAR",
+   "key": "E",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.9,
+    "graillon_formant": 1,
+    "comp_ratio": 5,
+    "sat_drive": 0.3,
+    "reverb_wet": 0.25,
+    "delay_mix": 0.15,
+    "air_db": 5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "POPSTAR F Major",
+   "style": "POPSTAR",
+   "key": "F",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.9,
+    "graillon_formant": 1,
+    "comp_ratio": 5,
+    "sat_drive": 0.3,
+    "reverb_wet": 0.25,
+    "delay_mix": 0.15,
+    "air_db": 5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "POPSTAR F Natural Minor",
+   "style": "POPSTAR",
+   "key": "F",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.9,
+    "graillon_formant": 1,
+    "comp_ratio": 5,
+    "sat_drive": 0.3,
+    "reverb_wet": 0.25,
+    "delay_mix": 0.15,
+    "air_db": 5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "POPSTAR F# Major",
+   "style": "POPSTAR",
+   "key": "F#",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.9,
+    "graillon_formant": 1,
+    "comp_ratio": 5,
+    "sat_drive": 0.3,
+    "reverb_wet": 0.25,
+    "delay_mix": 0.15,
+    "air_db": 5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "POPSTAR F# Natural Minor",
+   "style": "POPSTAR",
+   "key": "F#",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.9,
+    "graillon_formant": 1,
+    "comp_ratio": 5,
+    "sat_drive": 0.3,
+    "reverb_wet": 0.25,
+    "delay_mix": 0.15,
+    "air_db": 5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "POPSTAR G Major",
+   "style": "POPSTAR",
+   "key": "G",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.9,
+    "graillon_formant": 1,
+    "comp_ratio": 5,
+    "sat_drive": 0.3,
+    "reverb_wet": 0.25,
+    "delay_mix": 0.15,
+    "air_db": 5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "POPSTAR G Natural Minor",
+   "style": "POPSTAR",
+   "key": "G",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.9,
+    "graillon_formant": 1,
+    "comp_ratio": 5,
+    "sat_drive": 0.3,
+    "reverb_wet": 0.25,
+    "delay_mix": 0.15,
+    "air_db": 5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "POPSTAR G# Major",
+   "style": "POPSTAR",
+   "key": "G#",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.9,
+    "graillon_formant": 1,
+    "comp_ratio": 5,
+    "sat_drive": 0.3,
+    "reverb_wet": 0.25,
+    "delay_mix": 0.15,
+    "air_db": 5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "POPSTAR G# Natural Minor",
+   "style": "POPSTAR",
+   "key": "G#",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.9,
+    "graillon_formant": 1,
+    "comp_ratio": 5,
+    "sat_drive": 0.3,
+    "reverb_wet": 0.25,
+    "delay_mix": 0.15,
+    "air_db": 5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "POPSTAR A Major",
+   "style": "POPSTAR",
+   "key": "A",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.9,
+    "graillon_formant": 1,
+    "comp_ratio": 5,
+    "sat_drive": 0.3,
+    "reverb_wet": 0.25,
+    "delay_mix": 0.15,
+    "air_db": 5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "POPSTAR A Natural Minor",
+   "style": "POPSTAR",
+   "key": "A",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.9,
+    "graillon_formant": 1,
+    "comp_ratio": 5,
+    "sat_drive": 0.3,
+    "reverb_wet": 0.25,
+    "delay_mix": 0.15,
+    "air_db": 5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "POPSTAR A# Major",
+   "style": "POPSTAR",
+   "key": "A#",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.9,
+    "graillon_formant": 1,
+    "comp_ratio": 5,
+    "sat_drive": 0.3,
+    "reverb_wet": 0.25,
+    "delay_mix": 0.15,
+    "air_db": 5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "POPSTAR A# Natural Minor",
+   "style": "POPSTAR",
+   "key": "A#",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.9,
+    "graillon_formant": 1,
+    "comp_ratio": 5,
+    "sat_drive": 0.3,
+    "reverb_wet": 0.25,
+    "delay_mix": 0.15,
+    "air_db": 5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "POPSTAR B Major",
+   "style": "POPSTAR",
+   "key": "B",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.9,
+    "graillon_formant": 1,
+    "comp_ratio": 5,
+    "sat_drive": 0.3,
+    "reverb_wet": 0.25,
+    "delay_mix": 0.15,
+    "air_db": 5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "POPSTAR B Natural Minor",
+   "style": "POPSTAR",
+   "key": "B",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.9,
+    "graillon_formant": 1,
+    "comp_ratio": 5,
+    "sat_drive": 0.3,
+    "reverb_wet": 0.25,
+    "delay_mix": 0.15,
+    "air_db": 5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "AFTER_HOURS C Major",
+   "style": "AFTER_HOURS",
+   "key": "C",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.75,
+    "graillon_formant": 0,
+    "comp_ratio": 3,
+    "sat_drive": 0.35,
+    "reverb_wet": 0.45,
+    "delay_mix": 0.28,
+    "air_db": 1
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "AFTER_HOURS C Natural Minor",
+   "style": "AFTER_HOURS",
+   "key": "C",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.75,
+    "graillon_formant": 0,
+    "comp_ratio": 3,
+    "sat_drive": 0.35,
+    "reverb_wet": 0.45,
+    "delay_mix": 0.28,
+    "air_db": 1
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "AFTER_HOURS C# Major",
+   "style": "AFTER_HOURS",
+   "key": "C#",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.75,
+    "graillon_formant": 0,
+    "comp_ratio": 3,
+    "sat_drive": 0.35,
+    "reverb_wet": 0.45,
+    "delay_mix": 0.28,
+    "air_db": 1
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "AFTER_HOURS C# Natural Minor",
+   "style": "AFTER_HOURS",
+   "key": "C#",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.75,
+    "graillon_formant": 0,
+    "comp_ratio": 3,
+    "sat_drive": 0.35,
+    "reverb_wet": 0.45,
+    "delay_mix": 0.28,
+    "air_db": 1
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "AFTER_HOURS D Major",
+   "style": "AFTER_HOURS",
+   "key": "D",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.75,
+    "graillon_formant": 0,
+    "comp_ratio": 3,
+    "sat_drive": 0.35,
+    "reverb_wet": 0.45,
+    "delay_mix": 0.28,
+    "air_db": 1
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "AFTER_HOURS D Natural Minor",
+   "style": "AFTER_HOURS",
+   "key": "D",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.75,
+    "graillon_formant": 0,
+    "comp_ratio": 3,
+    "sat_drive": 0.35,
+    "reverb_wet": 0.45,
+    "delay_mix": 0.28,
+    "air_db": 1
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "AFTER_HOURS D# Major",
+   "style": "AFTER_HOURS",
+   "key": "D#",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.75,
+    "graillon_formant": 0,
+    "comp_ratio": 3,
+    "sat_drive": 0.35,
+    "reverb_wet": 0.45,
+    "delay_mix": 0.28,
+    "air_db": 1
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "AFTER_HOURS D# Natural Minor",
+   "style": "AFTER_HOURS",
+   "key": "D#",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.75,
+    "graillon_formant": 0,
+    "comp_ratio": 3,
+    "sat_drive": 0.35,
+    "reverb_wet": 0.45,
+    "delay_mix": 0.28,
+    "air_db": 1
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "AFTER_HOURS E Major",
+   "style": "AFTER_HOURS",
+   "key": "E",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.75,
+    "graillon_formant": 0,
+    "comp_ratio": 3,
+    "sat_drive": 0.35,
+    "reverb_wet": 0.45,
+    "delay_mix": 0.28,
+    "air_db": 1
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "AFTER_HOURS E Natural Minor",
+   "style": "AFTER_HOURS",
+   "key": "E",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.75,
+    "graillon_formant": 0,
+    "comp_ratio": 3,
+    "sat_drive": 0.35,
+    "reverb_wet": 0.45,
+    "delay_mix": 0.28,
+    "air_db": 1
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "AFTER_HOURS F Major",
+   "style": "AFTER_HOURS",
+   "key": "F",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.75,
+    "graillon_formant": 0,
+    "comp_ratio": 3,
+    "sat_drive": 0.35,
+    "reverb_wet": 0.45,
+    "delay_mix": 0.28,
+    "air_db": 1
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "AFTER_HOURS F Natural Minor",
+   "style": "AFTER_HOURS",
+   "key": "F",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.75,
+    "graillon_formant": 0,
+    "comp_ratio": 3,
+    "sat_drive": 0.35,
+    "reverb_wet": 0.45,
+    "delay_mix": 0.28,
+    "air_db": 1
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "AFTER_HOURS F# Major",
+   "style": "AFTER_HOURS",
+   "key": "F#",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.75,
+    "graillon_formant": 0,
+    "comp_ratio": 3,
+    "sat_drive": 0.35,
+    "reverb_wet": 0.45,
+    "delay_mix": 0.28,
+    "air_db": 1
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "AFTER_HOURS F# Natural Minor",
+   "style": "AFTER_HOURS",
+   "key": "F#",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.75,
+    "graillon_formant": 0,
+    "comp_ratio": 3,
+    "sat_drive": 0.35,
+    "reverb_wet": 0.45,
+    "delay_mix": 0.28,
+    "air_db": 1
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "AFTER_HOURS G Major",
+   "style": "AFTER_HOURS",
+   "key": "G",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.75,
+    "graillon_formant": 0,
+    "comp_ratio": 3,
+    "sat_drive": 0.35,
+    "reverb_wet": 0.45,
+    "delay_mix": 0.28,
+    "air_db": 1
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "AFTER_HOURS G Natural Minor",
+   "style": "AFTER_HOURS",
+   "key": "G",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.75,
+    "graillon_formant": 0,
+    "comp_ratio": 3,
+    "sat_drive": 0.35,
+    "reverb_wet": 0.45,
+    "delay_mix": 0.28,
+    "air_db": 1
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "AFTER_HOURS G# Major",
+   "style": "AFTER_HOURS",
+   "key": "G#",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.75,
+    "graillon_formant": 0,
+    "comp_ratio": 3,
+    "sat_drive": 0.35,
+    "reverb_wet": 0.45,
+    "delay_mix": 0.28,
+    "air_db": 1
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "AFTER_HOURS G# Natural Minor",
+   "style": "AFTER_HOURS",
+   "key": "G#",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.75,
+    "graillon_formant": 0,
+    "comp_ratio": 3,
+    "sat_drive": 0.35,
+    "reverb_wet": 0.45,
+    "delay_mix": 0.28,
+    "air_db": 1
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "AFTER_HOURS A Major",
+   "style": "AFTER_HOURS",
+   "key": "A",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.75,
+    "graillon_formant": 0,
+    "comp_ratio": 3,
+    "sat_drive": 0.35,
+    "reverb_wet": 0.45,
+    "delay_mix": 0.28,
+    "air_db": 1
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "AFTER_HOURS A Natural Minor",
+   "style": "AFTER_HOURS",
+   "key": "A",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.75,
+    "graillon_formant": 0,
+    "comp_ratio": 3,
+    "sat_drive": 0.35,
+    "reverb_wet": 0.45,
+    "delay_mix": 0.28,
+    "air_db": 1
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "AFTER_HOURS A# Major",
+   "style": "AFTER_HOURS",
+   "key": "A#",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.75,
+    "graillon_formant": 0,
+    "comp_ratio": 3,
+    "sat_drive": 0.35,
+    "reverb_wet": 0.45,
+    "delay_mix": 0.28,
+    "air_db": 1
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "AFTER_HOURS A# Natural Minor",
+   "style": "AFTER_HOURS",
+   "key": "A#",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.75,
+    "graillon_formant": 0,
+    "comp_ratio": 3,
+    "sat_drive": 0.35,
+    "reverb_wet": 0.45,
+    "delay_mix": 0.28,
+    "air_db": 1
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "AFTER_HOURS B Major",
+   "style": "AFTER_HOURS",
+   "key": "B",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.75,
+    "graillon_formant": 0,
+    "comp_ratio": 3,
+    "sat_drive": 0.35,
+    "reverb_wet": 0.45,
+    "delay_mix": 0.28,
+    "air_db": 1
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "AFTER_HOURS B Natural Minor",
+   "style": "AFTER_HOURS",
+   "key": "B",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.75,
+    "graillon_formant": 0,
+    "comp_ratio": 3,
+    "sat_drive": 0.35,
+    "reverb_wet": 0.45,
+    "delay_mix": 0.28,
+    "air_db": 1
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "NATURAL C Major",
+   "style": "NATURAL",
+   "key": "C",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.35,
+    "graillon_formant": 0,
+    "comp_ratio": 2.5,
+    "sat_drive": 0.1,
+    "reverb_wet": 0.1,
+    "delay_mix": 0.05,
+    "air_db": 1.5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "NATURAL C Natural Minor",
+   "style": "NATURAL",
+   "key": "C",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.35,
+    "graillon_formant": 0,
+    "comp_ratio": 2.5,
+    "sat_drive": 0.1,
+    "reverb_wet": 0.1,
+    "delay_mix": 0.05,
+    "air_db": 1.5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "NATURAL C# Major",
+   "style": "NATURAL",
+   "key": "C#",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.35,
+    "graillon_formant": 0,
+    "comp_ratio": 2.5,
+    "sat_drive": 0.1,
+    "reverb_wet": 0.1,
+    "delay_mix": 0.05,
+    "air_db": 1.5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "NATURAL C# Natural Minor",
+   "style": "NATURAL",
+   "key": "C#",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.35,
+    "graillon_formant": 0,
+    "comp_ratio": 2.5,
+    "sat_drive": 0.1,
+    "reverb_wet": 0.1,
+    "delay_mix": 0.05,
+    "air_db": 1.5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "NATURAL D Major",
+   "style": "NATURAL",
+   "key": "D",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.35,
+    "graillon_formant": 0,
+    "comp_ratio": 2.5,
+    "sat_drive": 0.1,
+    "reverb_wet": 0.1,
+    "delay_mix": 0.05,
+    "air_db": 1.5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "NATURAL D Natural Minor",
+   "style": "NATURAL",
+   "key": "D",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.35,
+    "graillon_formant": 0,
+    "comp_ratio": 2.5,
+    "sat_drive": 0.1,
+    "reverb_wet": 0.1,
+    "delay_mix": 0.05,
+    "air_db": 1.5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "NATURAL D# Major",
+   "style": "NATURAL",
+   "key": "D#",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.35,
+    "graillon_formant": 0,
+    "comp_ratio": 2.5,
+    "sat_drive": 0.1,
+    "reverb_wet": 0.1,
+    "delay_mix": 0.05,
+    "air_db": 1.5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "NATURAL D# Natural Minor",
+   "style": "NATURAL",
+   "key": "D#",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.35,
+    "graillon_formant": 0,
+    "comp_ratio": 2.5,
+    "sat_drive": 0.1,
+    "reverb_wet": 0.1,
+    "delay_mix": 0.05,
+    "air_db": 1.5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "NATURAL E Major",
+   "style": "NATURAL",
+   "key": "E",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.35,
+    "graillon_formant": 0,
+    "comp_ratio": 2.5,
+    "sat_drive": 0.1,
+    "reverb_wet": 0.1,
+    "delay_mix": 0.05,
+    "air_db": 1.5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "NATURAL E Natural Minor",
+   "style": "NATURAL",
+   "key": "E",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.35,
+    "graillon_formant": 0,
+    "comp_ratio": 2.5,
+    "sat_drive": 0.1,
+    "reverb_wet": 0.1,
+    "delay_mix": 0.05,
+    "air_db": 1.5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "NATURAL F Major",
+   "style": "NATURAL",
+   "key": "F",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.35,
+    "graillon_formant": 0,
+    "comp_ratio": 2.5,
+    "sat_drive": 0.1,
+    "reverb_wet": 0.1,
+    "delay_mix": 0.05,
+    "air_db": 1.5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "NATURAL F Natural Minor",
+   "style": "NATURAL",
+   "key": "F",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.35,
+    "graillon_formant": 0,
+    "comp_ratio": 2.5,
+    "sat_drive": 0.1,
+    "reverb_wet": 0.1,
+    "delay_mix": 0.05,
+    "air_db": 1.5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "NATURAL F# Major",
+   "style": "NATURAL",
+   "key": "F#",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.35,
+    "graillon_formant": 0,
+    "comp_ratio": 2.5,
+    "sat_drive": 0.1,
+    "reverb_wet": 0.1,
+    "delay_mix": 0.05,
+    "air_db": 1.5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "NATURAL F# Natural Minor",
+   "style": "NATURAL",
+   "key": "F#",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.35,
+    "graillon_formant": 0,
+    "comp_ratio": 2.5,
+    "sat_drive": 0.1,
+    "reverb_wet": 0.1,
+    "delay_mix": 0.05,
+    "air_db": 1.5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "NATURAL G Major",
+   "style": "NATURAL",
+   "key": "G",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.35,
+    "graillon_formant": 0,
+    "comp_ratio": 2.5,
+    "sat_drive": 0.1,
+    "reverb_wet": 0.1,
+    "delay_mix": 0.05,
+    "air_db": 1.5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "NATURAL G Natural Minor",
+   "style": "NATURAL",
+   "key": "G",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.35,
+    "graillon_formant": 0,
+    "comp_ratio": 2.5,
+    "sat_drive": 0.1,
+    "reverb_wet": 0.1,
+    "delay_mix": 0.05,
+    "air_db": 1.5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "NATURAL G# Major",
+   "style": "NATURAL",
+   "key": "G#",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.35,
+    "graillon_formant": 0,
+    "comp_ratio": 2.5,
+    "sat_drive": 0.1,
+    "reverb_wet": 0.1,
+    "delay_mix": 0.05,
+    "air_db": 1.5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "NATURAL G# Natural Minor",
+   "style": "NATURAL",
+   "key": "G#",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.35,
+    "graillon_formant": 0,
+    "comp_ratio": 2.5,
+    "sat_drive": 0.1,
+    "reverb_wet": 0.1,
+    "delay_mix": 0.05,
+    "air_db": 1.5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "NATURAL A Major",
+   "style": "NATURAL",
+   "key": "A",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.35,
+    "graillon_formant": 0,
+    "comp_ratio": 2.5,
+    "sat_drive": 0.1,
+    "reverb_wet": 0.1,
+    "delay_mix": 0.05,
+    "air_db": 1.5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "NATURAL A Natural Minor",
+   "style": "NATURAL",
+   "key": "A",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.35,
+    "graillon_formant": 0,
+    "comp_ratio": 2.5,
+    "sat_drive": 0.1,
+    "reverb_wet": 0.1,
+    "delay_mix": 0.05,
+    "air_db": 1.5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "NATURAL A# Major",
+   "style": "NATURAL",
+   "key": "A#",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.35,
+    "graillon_formant": 0,
+    "comp_ratio": 2.5,
+    "sat_drive": 0.1,
+    "reverb_wet": 0.1,
+    "delay_mix": 0.05,
+    "air_db": 1.5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "NATURAL A# Natural Minor",
+   "style": "NATURAL",
+   "key": "A#",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.35,
+    "graillon_formant": 0,
+    "comp_ratio": 2.5,
+    "sat_drive": 0.1,
+    "reverb_wet": 0.1,
+    "delay_mix": 0.05,
+    "air_db": 1.5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "NATURAL B Major",
+   "style": "NATURAL",
+   "key": "B",
+   "mode": "Major",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.35,
+    "graillon_formant": 0,
+    "comp_ratio": 2.5,
+    "sat_drive": 0.1,
+    "reverb_wet": 0.1,
+    "delay_mix": 0.05,
+    "air_db": 1.5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "NATURAL B Natural Minor",
+   "style": "NATURAL",
+   "key": "B",
+   "mode": "Natural Minor",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.35,
+    "graillon_formant": 0,
+    "comp_ratio": 2.5,
+    "sat_drive": 0.1,
+    "reverb_wet": 0.1,
+    "delay_mix": 0.05,
+    "air_db": 1.5
+   },
+   "notes": "Production reference style, not voice cloning. Set pitch correction root/mode to song key, gain-stage to -18dBFS peaks before chain."
+  },
+  {
+   "name": "NATURAL VARIANT 001",
+   "style": "NATURAL",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.296,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.245,
+    "sat_drive": 0.086,
+    "reverb_wet": 0.084,
+    "delay_mix": 0.055,
+    "air_db": 1.527
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "AFTER_HOURS VARIANT 002",
+   "style": "AFTER_HOURS",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.727,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.662,
+    "sat_drive": 0.351,
+    "reverb_wet": 0.365,
+    "delay_mix": 0.246,
+    "air_db": 1.06
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "AFTER_HOURS VARIANT 003",
+   "style": "AFTER_HOURS",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.726,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.734,
+    "sat_drive": 0.402,
+    "reverb_wet": 0.497,
+    "delay_mix": 0.242,
+    "air_db": 0.969
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "STREET VARIANT 004",
+   "style": "STREET",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.517,
+    "graillon_formant": -1.183,
+    "comp_ratio": 7.477,
+    "sat_drive": 0.46,
+    "reverb_wet": 0.101,
+    "delay_mix": 0.091,
+    "air_db": 2.083
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "MELODIC VARIANT 005",
+   "style": "MELODIC",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.928,
+    "graillon_formant": 0.0,
+    "comp_ratio": 4.757,
+    "sat_drive": 0.238,
+    "reverb_wet": 0.225,
+    "delay_mix": 0.136,
+    "air_db": 3.142
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "STREET VARIANT 006",
+   "style": "STREET",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.619,
+    "graillon_formant": -1.082,
+    "comp_ratio": 6.547,
+    "sat_drive": 0.49,
+    "reverb_wet": 0.11,
+    "delay_mix": 0.067,
+    "air_db": 1.786
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "MELODIC VARIANT 007",
+   "style": "MELODIC",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.809,
+    "graillon_formant": 0.0,
+    "comp_ratio": 4.535,
+    "sat_drive": 0.216,
+    "reverb_wet": 0.207,
+    "delay_mix": 0.128,
+    "air_db": 3.242
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "NATURAL VARIANT 008",
+   "style": "NATURAL",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.371,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.171,
+    "sat_drive": 0.109,
+    "reverb_wet": 0.087,
+    "delay_mix": 0.048,
+    "air_db": 1.794
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "NATURAL VARIANT 009",
+   "style": "NATURAL",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.376,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.324,
+    "sat_drive": 0.111,
+    "reverb_wet": 0.082,
+    "delay_mix": 0.056,
+    "air_db": 1.683
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "POPSTAR VARIANT 010",
+   "style": "POPSTAR",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.816,
+    "graillon_formant": 0.884,
+    "comp_ratio": 5.886,
+    "sat_drive": 0.345,
+    "reverb_wet": 0.231,
+    "delay_mix": 0.159,
+    "air_db": 4.791
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "NATURAL VARIANT 011",
+   "style": "NATURAL",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.344,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.247,
+    "sat_drive": 0.102,
+    "reverb_wet": 0.091,
+    "delay_mix": 0.052,
+    "air_db": 1.739
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "POPSTAR VARIANT 012",
+   "style": "POPSTAR",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.85,
+    "graillon_formant": 1.199,
+    "comp_ratio": 4.277,
+    "sat_drive": 0.299,
+    "reverb_wet": 0.276,
+    "delay_mix": 0.172,
+    "air_db": 4.306
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "PLUTO VARIANT 013",
+   "style": "PLUTO",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.117,
+    "graillon_formant": 1.938,
+    "comp_ratio": 4.952,
+    "sat_drive": 0.381,
+    "reverb_wet": 0.36,
+    "delay_mix": 0.182,
+    "air_db": 4.754
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "MELODIC VARIANT 014",
+   "style": "MELODIC",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.911,
+    "graillon_formant": 0.0,
+    "comp_ratio": 4.616,
+    "sat_drive": 0.275,
+    "reverb_wet": 0.244,
+    "delay_mix": 0.112,
+    "air_db": 2.752
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "PLUTO VARIANT 015",
+   "style": "PLUTO",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.981,
+    "graillon_formant": 2.363,
+    "comp_ratio": 6.902,
+    "sat_drive": 0.362,
+    "reverb_wet": 0.3,
+    "delay_mix": 0.157,
+    "air_db": 4.66
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "NATURAL VARIANT 016",
+   "style": "NATURAL",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.322,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.609,
+    "sat_drive": 0.086,
+    "reverb_wet": 0.111,
+    "delay_mix": 0.051,
+    "air_db": 1.667
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "AFTER_HOURS VARIANT 017",
+   "style": "AFTER_HOURS",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.876,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.986,
+    "sat_drive": 0.296,
+    "reverb_wet": 0.425,
+    "delay_mix": 0.334,
+    "air_db": 1.123
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "PLUTO VARIANT 018",
+   "style": "PLUTO",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.823,
+    "graillon_formant": 2.302,
+    "comp_ratio": 7.073,
+    "sat_drive": 0.334,
+    "reverb_wet": 0.298,
+    "delay_mix": 0.149,
+    "air_db": 4.417
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "PLUTO VARIANT 019",
+   "style": "PLUTO",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.851,
+    "graillon_formant": 1.98,
+    "comp_ratio": 6.12,
+    "sat_drive": 0.362,
+    "reverb_wet": 0.345,
+    "delay_mix": 0.174,
+    "air_db": 3.539
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "AFTER_HOURS VARIANT 020",
+   "style": "AFTER_HOURS",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.827,
+    "graillon_formant": 0.0,
+    "comp_ratio": 3.256,
+    "sat_drive": 0.336,
+    "reverb_wet": 0.481,
+    "delay_mix": 0.266,
+    "air_db": 1.16
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "POPSTAR VARIANT 021",
+   "style": "POPSTAR",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.764,
+    "graillon_formant": 0.89,
+    "comp_ratio": 4.676,
+    "sat_drive": 0.311,
+    "reverb_wet": 0.223,
+    "delay_mix": 0.133,
+    "air_db": 4.142
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "NATURAL VARIANT 022",
+   "style": "NATURAL",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.288,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.031,
+    "sat_drive": 0.093,
+    "reverb_wet": 0.101,
+    "delay_mix": 0.046,
+    "air_db": 1.491
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "AFTER_HOURS VARIANT 023",
+   "style": "AFTER_HOURS",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.64,
+    "graillon_formant": 0.0,
+    "comp_ratio": 3.085,
+    "sat_drive": 0.346,
+    "reverb_wet": 0.501,
+    "delay_mix": 0.314,
+    "air_db": 0.876
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "MELODIC VARIANT 024",
+   "style": "MELODIC",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.904,
+    "graillon_formant": 0.0,
+    "comp_ratio": 3.858,
+    "sat_drive": 0.286,
+    "reverb_wet": 0.181,
+    "delay_mix": 0.127,
+    "air_db": 3.175
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "MELODIC VARIANT 025",
+   "style": "MELODIC",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.817,
+    "graillon_formant": 0.0,
+    "comp_ratio": 4.579,
+    "sat_drive": 0.225,
+    "reverb_wet": 0.193,
+    "delay_mix": 0.118,
+    "air_db": 2.906
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "STREET VARIANT 026",
+   "style": "STREET",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.591,
+    "graillon_formant": -1.15,
+    "comp_ratio": 6.641,
+    "sat_drive": 0.618,
+    "reverb_wet": 0.137,
+    "delay_mix": 0.067,
+    "air_db": 2.122
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "AFTER_HOURS VARIANT 027",
+   "style": "AFTER_HOURS",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.851,
+    "graillon_formant": 0.0,
+    "comp_ratio": 3.512,
+    "sat_drive": 0.399,
+    "reverb_wet": 0.39,
+    "delay_mix": 0.278,
+    "air_db": 0.885
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "POPSTAR VARIANT 028",
+   "style": "POPSTAR",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.045,
+    "graillon_formant": 0.866,
+    "comp_ratio": 4.004,
+    "sat_drive": 0.287,
+    "reverb_wet": 0.293,
+    "delay_mix": 0.167,
+    "air_db": 4.57
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "NATURAL VARIANT 029",
+   "style": "NATURAL",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.414,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.556,
+    "sat_drive": 0.109,
+    "reverb_wet": 0.086,
+    "delay_mix": 0.046,
+    "air_db": 1.781
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "AFTER_HOURS VARIANT 030",
+   "style": "AFTER_HOURS",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.821,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.776,
+    "sat_drive": 0.287,
+    "reverb_wet": 0.446,
+    "delay_mix": 0.327,
+    "air_db": 1.012
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "MELODIC VARIANT 031",
+   "style": "MELODIC",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.007,
+    "graillon_formant": 0.0,
+    "comp_ratio": 3.497,
+    "sat_drive": 0.26,
+    "reverb_wet": 0.235,
+    "delay_mix": 0.107,
+    "air_db": 2.544
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "AFTER_HOURS VARIANT 032",
+   "style": "AFTER_HOURS",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.674,
+    "graillon_formant": 0.0,
+    "comp_ratio": 3.143,
+    "sat_drive": 0.339,
+    "reverb_wet": 0.465,
+    "delay_mix": 0.283,
+    "air_db": 1.174
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "PLUTO VARIANT 033",
+   "style": "PLUTO",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.068,
+    "graillon_formant": 1.851,
+    "comp_ratio": 5.437,
+    "sat_drive": 0.341,
+    "reverb_wet": 0.317,
+    "delay_mix": 0.177,
+    "air_db": 4.686
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "MELODIC VARIANT 034",
+   "style": "MELODIC",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.683,
+    "graillon_formant": 0.0,
+    "comp_ratio": 4.101,
+    "sat_drive": 0.21,
+    "reverb_wet": 0.223,
+    "delay_mix": 0.12,
+    "air_db": 2.559
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "STREET VARIANT 035",
+   "style": "STREET",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.691,
+    "graillon_formant": -1.152,
+    "comp_ratio": 7.582,
+    "sat_drive": 0.475,
+    "reverb_wet": 0.136,
+    "delay_mix": 0.087,
+    "air_db": 2.089
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "NATURAL VARIANT 036",
+   "style": "NATURAL",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.354,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.555,
+    "sat_drive": 0.117,
+    "reverb_wet": 0.084,
+    "delay_mix": 0.058,
+    "air_db": 1.359
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "MELODIC VARIANT 037",
+   "style": "MELODIC",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.932,
+    "graillon_formant": 0.0,
+    "comp_ratio": 3.651,
+    "sat_drive": 0.221,
+    "reverb_wet": 0.206,
+    "delay_mix": 0.129,
+    "air_db": 3.423
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "AFTER_HOURS VARIANT 038",
+   "style": "AFTER_HOURS",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.747,
+    "graillon_formant": 0.0,
+    "comp_ratio": 3.415,
+    "sat_drive": 0.293,
+    "reverb_wet": 0.436,
+    "delay_mix": 0.255,
+    "air_db": 0.801
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "PLUTO VARIANT 039",
+   "style": "PLUTO",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.055,
+    "graillon_formant": 1.81,
+    "comp_ratio": 6.579,
+    "sat_drive": 0.408,
+    "reverb_wet": 0.291,
+    "delay_mix": 0.145,
+    "air_db": 3.32
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "NATURAL VARIANT 040",
+   "style": "NATURAL",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.407,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.835,
+    "sat_drive": 0.103,
+    "reverb_wet": 0.086,
+    "delay_mix": 0.043,
+    "air_db": 1.385
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "MELODIC VARIANT 041",
+   "style": "MELODIC",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.986,
+    "graillon_formant": 0.0,
+    "comp_ratio": 3.599,
+    "sat_drive": 0.21,
+    "reverb_wet": 0.245,
+    "delay_mix": 0.138,
+    "air_db": 2.888
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "AFTER_HOURS VARIANT 042",
+   "style": "AFTER_HOURS",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.825,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.684,
+    "sat_drive": 0.303,
+    "reverb_wet": 0.504,
+    "delay_mix": 0.244,
+    "air_db": 0.965
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "PLUTO VARIANT 043",
+   "style": "PLUTO",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.095,
+    "graillon_formant": 1.866,
+    "comp_ratio": 7.034,
+    "sat_drive": 0.448,
+    "reverb_wet": 0.344,
+    "delay_mix": 0.202,
+    "air_db": 3.627
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "NATURAL VARIANT 044",
+   "style": "NATURAL",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.295,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.859,
+    "sat_drive": 0.089,
+    "reverb_wet": 0.113,
+    "delay_mix": 0.049,
+    "air_db": 1.383
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "PLUTO VARIANT 045",
+   "style": "PLUTO",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.889,
+    "graillon_formant": 2.128,
+    "comp_ratio": 5.756,
+    "sat_drive": 0.365,
+    "reverb_wet": 0.248,
+    "delay_mix": 0.2,
+    "air_db": 3.762
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "AFTER_HOURS VARIANT 046",
+   "style": "AFTER_HOURS",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.72,
+    "graillon_formant": 0.0,
+    "comp_ratio": 3.043,
+    "sat_drive": 0.411,
+    "reverb_wet": 0.381,
+    "delay_mix": 0.333,
+    "air_db": 0.871
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "STREET VARIANT 047",
+   "style": "STREET",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.489,
+    "graillon_formant": -1.039,
+    "comp_ratio": 7.506,
+    "sat_drive": 0.613,
+    "reverb_wet": 0.117,
+    "delay_mix": 0.095,
+    "air_db": 1.693
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "AFTER_HOURS VARIANT 048",
+   "style": "AFTER_HOURS",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.657,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.923,
+    "sat_drive": 0.353,
+    "reverb_wet": 0.505,
+    "delay_mix": 0.301,
+    "air_db": 1.176
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "NATURAL VARIANT 049",
+   "style": "NATURAL",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.374,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.07,
+    "sat_drive": 0.107,
+    "reverb_wet": 0.093,
+    "delay_mix": 0.046,
+    "air_db": 1.709
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "NATURAL VARIANT 050",
+   "style": "NATURAL",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.406,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.667,
+    "sat_drive": 0.093,
+    "reverb_wet": 0.108,
+    "delay_mix": 0.051,
+    "air_db": 1.315
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "NATURAL VARIANT 051",
+   "style": "NATURAL",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.412,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.903,
+    "sat_drive": 0.105,
+    "reverb_wet": 0.092,
+    "delay_mix": 0.051,
+    "air_db": 1.2
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "STREET VARIANT 052",
+   "style": "STREET",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.53,
+    "graillon_formant": -1.114,
+    "comp_ratio": 8.341,
+    "sat_drive": 0.511,
+    "reverb_wet": 0.117,
+    "delay_mix": 0.086,
+    "air_db": 2.009
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "NATURAL VARIANT 053",
+   "style": "NATURAL",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.304,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.515,
+    "sat_drive": 0.105,
+    "reverb_wet": 0.093,
+    "delay_mix": 0.056,
+    "air_db": 1.651
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "NATURAL VARIANT 054",
+   "style": "NATURAL",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.323,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.147,
+    "sat_drive": 0.082,
+    "reverb_wet": 0.119,
+    "delay_mix": 0.052,
+    "air_db": 1.661
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "POPSTAR VARIANT 055",
+   "style": "POPSTAR",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.869,
+    "graillon_formant": 1.052,
+    "comp_ratio": 4.389,
+    "sat_drive": 0.324,
+    "reverb_wet": 0.249,
+    "delay_mix": 0.135,
+    "air_db": 5.312
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "MELODIC VARIANT 056",
+   "style": "MELODIC",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.984,
+    "graillon_formant": 0.0,
+    "comp_ratio": 4.617,
+    "sat_drive": 0.278,
+    "reverb_wet": 0.195,
+    "delay_mix": 0.135,
+    "air_db": 3.235
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "POPSTAR VARIANT 057",
+   "style": "POPSTAR",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.738,
+    "graillon_formant": 0.9,
+    "comp_ratio": 5.697,
+    "sat_drive": 0.295,
+    "reverb_wet": 0.28,
+    "delay_mix": 0.16,
+    "air_db": 5.976
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "AFTER_HOURS VARIANT 058",
+   "style": "AFTER_HOURS",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.695,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.931,
+    "sat_drive": 0.394,
+    "reverb_wet": 0.521,
+    "delay_mix": 0.272,
+    "air_db": 1.163
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "POPSTAR VARIANT 059",
+   "style": "POPSTAR",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.043,
+    "graillon_formant": 1.097,
+    "comp_ratio": 4.949,
+    "sat_drive": 0.271,
+    "reverb_wet": 0.225,
+    "delay_mix": 0.158,
+    "air_db": 5.532
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "AFTER_HOURS VARIANT 060",
+   "style": "AFTER_HOURS",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.745,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.928,
+    "sat_drive": 0.38,
+    "reverb_wet": 0.402,
+    "delay_mix": 0.262,
+    "air_db": 1.157
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "MELODIC VARIANT 061",
+   "style": "MELODIC",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.727,
+    "graillon_formant": 0.0,
+    "comp_ratio": 4.31,
+    "sat_drive": 0.271,
+    "reverb_wet": 0.182,
+    "delay_mix": 0.116,
+    "air_db": 3.051
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "POPSTAR VARIANT 062",
+   "style": "POPSTAR",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.742,
+    "graillon_formant": 1.133,
+    "comp_ratio": 4.779,
+    "sat_drive": 0.332,
+    "reverb_wet": 0.295,
+    "delay_mix": 0.121,
+    "air_db": 5.761
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "AFTER_HOURS VARIANT 063",
+   "style": "AFTER_HOURS",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.714,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.822,
+    "sat_drive": 0.385,
+    "reverb_wet": 0.514,
+    "delay_mix": 0.331,
+    "air_db": 0.968
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "NATURAL VARIANT 064",
+   "style": "NATURAL",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.383,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.898,
+    "sat_drive": 0.1,
+    "reverb_wet": 0.091,
+    "delay_mix": 0.05,
+    "air_db": 1.433
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "NATURAL VARIANT 065",
+   "style": "NATURAL",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.375,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.165,
+    "sat_drive": 0.099,
+    "reverb_wet": 0.085,
+    "delay_mix": 0.052,
+    "air_db": 1.216
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "POPSTAR VARIANT 066",
+   "style": "POPSTAR",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.933,
+    "graillon_formant": 1.065,
+    "comp_ratio": 4.168,
+    "sat_drive": 0.291,
+    "reverb_wet": 0.287,
+    "delay_mix": 0.131,
+    "air_db": 4.52
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "STREET VARIANT 067",
+   "style": "STREET",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.531,
+    "graillon_formant": -0.931,
+    "comp_ratio": 8.836,
+    "sat_drive": 0.523,
+    "reverb_wet": 0.132,
+    "delay_mix": 0.091,
+    "air_db": 1.802
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "MELODIC VARIANT 068",
+   "style": "MELODIC",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.84,
+    "graillon_formant": 0.0,
+    "comp_ratio": 3.283,
+    "sat_drive": 0.295,
+    "reverb_wet": 0.196,
+    "delay_mix": 0.099,
+    "air_db": 3.549
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "MELODIC VARIANT 069",
+   "style": "MELODIC",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.936,
+    "graillon_formant": 0.0,
+    "comp_ratio": 3.519,
+    "sat_drive": 0.202,
+    "reverb_wet": 0.189,
+    "delay_mix": 0.102,
+    "air_db": 3.203
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "AFTER_HOURS VARIANT 070",
+   "style": "AFTER_HOURS",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.884,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.707,
+    "sat_drive": 0.332,
+    "reverb_wet": 0.469,
+    "delay_mix": 0.332,
+    "air_db": 1.087
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "PLUTO VARIANT 071",
+   "style": "PLUTO",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.186,
+    "graillon_formant": 1.686,
+    "comp_ratio": 4.862,
+    "sat_drive": 0.37,
+    "reverb_wet": 0.321,
+    "delay_mix": 0.213,
+    "air_db": 3.835
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "NATURAL VARIANT 072",
+   "style": "NATURAL",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.308,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.831,
+    "sat_drive": 0.09,
+    "reverb_wet": 0.108,
+    "delay_mix": 0.046,
+    "air_db": 1.611
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "MELODIC VARIANT 073",
+   "style": "MELODIC",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.951,
+    "graillon_formant": 0.0,
+    "comp_ratio": 3.266,
+    "sat_drive": 0.253,
+    "reverb_wet": 0.234,
+    "delay_mix": 0.099,
+    "air_db": 3.177
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "MELODIC VARIANT 074",
+   "style": "MELODIC",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.969,
+    "graillon_formant": 0.0,
+    "comp_ratio": 3.369,
+    "sat_drive": 0.296,
+    "reverb_wet": 0.232,
+    "delay_mix": 0.136,
+    "air_db": 3.249
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "POPSTAR VARIANT 075",
+   "style": "POPSTAR",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.783,
+    "graillon_formant": 1.009,
+    "comp_ratio": 5.301,
+    "sat_drive": 0.314,
+    "reverb_wet": 0.292,
+    "delay_mix": 0.166,
+    "air_db": 4.93
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "NATURAL VARIANT 076",
+   "style": "NATURAL",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.363,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.245,
+    "sat_drive": 0.117,
+    "reverb_wet": 0.091,
+    "delay_mix": 0.049,
+    "air_db": 1.65
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "AFTER_HOURS VARIANT 077",
+   "style": "AFTER_HOURS",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.783,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.434,
+    "sat_drive": 0.399,
+    "reverb_wet": 0.393,
+    "delay_mix": 0.248,
+    "air_db": 1.119
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "STREET VARIANT 078",
+   "style": "STREET",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.547,
+    "graillon_formant": -1.038,
+    "comp_ratio": 9.216,
+    "sat_drive": 0.562,
+    "reverb_wet": 0.121,
+    "delay_mix": 0.07,
+    "air_db": 1.793
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "POPSTAR VARIANT 079",
+   "style": "POPSTAR",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.896,
+    "graillon_formant": 1.103,
+    "comp_ratio": 5.381,
+    "sat_drive": 0.318,
+    "reverb_wet": 0.249,
+    "delay_mix": 0.168,
+    "air_db": 4.186
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "PLUTO VARIANT 080",
+   "style": "PLUTO",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.962,
+    "graillon_formant": 1.795,
+    "comp_ratio": 6.394,
+    "sat_drive": 0.379,
+    "reverb_wet": 0.306,
+    "delay_mix": 0.169,
+    "air_db": 4.795
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "AFTER_HOURS VARIANT 081",
+   "style": "AFTER_HOURS",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.699,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.725,
+    "sat_drive": 0.315,
+    "reverb_wet": 0.382,
+    "delay_mix": 0.246,
+    "air_db": 0.848
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "AFTER_HOURS VARIANT 082",
+   "style": "AFTER_HOURS",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.885,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.63,
+    "sat_drive": 0.383,
+    "reverb_wet": 0.41,
+    "delay_mix": 0.29,
+    "air_db": 1.104
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "AFTER_HOURS VARIANT 083",
+   "style": "AFTER_HOURS",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.685,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.633,
+    "sat_drive": 0.312,
+    "reverb_wet": 0.392,
+    "delay_mix": 0.226,
+    "air_db": 1.014
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "STREET VARIANT 084",
+   "style": "STREET",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.491,
+    "graillon_formant": -0.822,
+    "comp_ratio": 7.335,
+    "sat_drive": 0.648,
+    "reverb_wet": 0.127,
+    "delay_mix": 0.088,
+    "air_db": 1.682
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "MELODIC VARIANT 085",
+   "style": "MELODIC",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.875,
+    "graillon_formant": 0.0,
+    "comp_ratio": 3.905,
+    "sat_drive": 0.218,
+    "reverb_wet": 0.181,
+    "delay_mix": 0.141,
+    "air_db": 2.973
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "MELODIC VARIANT 086",
+   "style": "MELODIC",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.816,
+    "graillon_formant": 0.0,
+    "comp_ratio": 4.207,
+    "sat_drive": 0.205,
+    "reverb_wet": 0.189,
+    "delay_mix": 0.123,
+    "air_db": 2.765
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "PLUTO VARIANT 087",
+   "style": "PLUTO",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.847,
+    "graillon_formant": 2.212,
+    "comp_ratio": 6.255,
+    "sat_drive": 0.447,
+    "reverb_wet": 0.267,
+    "delay_mix": 0.182,
+    "air_db": 3.921
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "POPSTAR VARIANT 088",
+   "style": "POPSTAR",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.827,
+    "graillon_formant": 1.035,
+    "comp_ratio": 4.858,
+    "sat_drive": 0.308,
+    "reverb_wet": 0.206,
+    "delay_mix": 0.178,
+    "air_db": 4.198
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "PLUTO VARIANT 089",
+   "style": "PLUTO",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.05,
+    "graillon_formant": 1.812,
+    "comp_ratio": 4.995,
+    "sat_drive": 0.358,
+    "reverb_wet": 0.306,
+    "delay_mix": 0.155,
+    "air_db": 3.854
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "NATURAL VARIANT 090",
+   "style": "NATURAL",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.363,
+    "graillon_formant": 0.0,
+    "comp_ratio": 2.231,
+    "sat_drive": 0.108,
+    "reverb_wet": 0.108,
+    "delay_mix": 0.049,
+    "air_db": 1.612
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "STREET VARIANT 091",
+   "style": "STREET",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.669,
+    "graillon_formant": -1.05,
+    "comp_ratio": 8.516,
+    "sat_drive": 0.645,
+    "reverb_wet": 0.116,
+    "delay_mix": 0.081,
+    "air_db": 2.118
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "STREET VARIANT 092",
+   "style": "STREET",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.678,
+    "graillon_formant": -0.829,
+    "comp_ratio": 6.931,
+    "sat_drive": 0.508,
+    "reverb_wet": 0.132,
+    "delay_mix": 0.082,
+    "air_db": 1.831
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "MELODIC VARIANT 093",
+   "style": "MELODIC",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.839,
+    "graillon_formant": 0.0,
+    "comp_ratio": 3.844,
+    "sat_drive": 0.227,
+    "reverb_wet": 0.224,
+    "delay_mix": 0.117,
+    "air_db": 3.118
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "POPSTAR VARIANT 094",
+   "style": "POPSTAR",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.984,
+    "graillon_formant": 1.041,
+    "comp_ratio": 4.052,
+    "sat_drive": 0.267,
+    "reverb_wet": 0.267,
+    "delay_mix": 0.172,
+    "air_db": 5.174
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "MELODIC VARIANT 095",
+   "style": "MELODIC",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 1.02,
+    "graillon_formant": 0.0,
+    "comp_ratio": 3.631,
+    "sat_drive": 0.204,
+    "reverb_wet": 0.243,
+    "delay_mix": 0.119,
+    "air_db": 3.182
+   },
+   "notes": "Generated variant, tune by ear."
+  },
+  {
+   "name": "STREET VARIANT 096",
+   "style": "STREET",
+   "key": "any",
+   "mode": "any",
+   "chain": [
+    "Graillon 3 / Logic Pitch Correction",
+    "TDR Nova",
+    "FETish",
+    "LALA",
+    "Rare",
+    "IVGI2",
+    "OTT (parallel, optional)",
+    "TAL-Reverb-4 / Valhalla Supermassive",
+    "ChowTapeModel",
+    "LoudMax (bus only)"
+   ],
+   "params": {
+    "pitch_correction": 0.524,
+    "graillon_formant": -1.034,
+    "comp_ratio": 8.431,
+    "sat_drive": 0.548,
+    "reverb_wet": 0.1,
+    "delay_mix": 0.075,
+    "air_db": 1.867
+   },
+   "notes": "Generated variant, tune by ear."
+  }
+ ]
+}

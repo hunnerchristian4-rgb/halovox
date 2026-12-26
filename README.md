@@ -1,12 +1,14 @@
-# HALOVOX 3.0 — Free Professional Vocal Studio for Logic Pro
+# HALOVOX 3.0 — Free Professional Vocal Studio for Every Major DAW
 
-A free, $0 vocal chain + preset system for Logic Pro, built only from
-industry-standard free plugins. No paid plugins required.
+A free, $0 vocal chain + preset system built only from industry-standard
+free plugins. No paid plugins required. Works in Logic Pro, GarageBand,
+Ableton Live, FL Studio, Reaper, Pro Tools, Cubase, Studio One, and Bitwig —
+see [DAWS.md](DAWS.md) for your DAW's format (AU / VST3 / AAX) and setup guide.
 
 ## Get it
 - Clone/download this repo.
-- Install the free plugins in `PLUGINS.md` (official links, AU versions for Logic).
-- Open `HALOVOX-3.0.logicx` (included template) or build the chain below on any audio track.
+- Install the free plugins in `PLUGINS.md` in your DAW's format (see `DAWS.md`).
+- Logic: open `HALOVOX-3.0.logicx` (included template). Any DAW: follow your guide in `daws/` to build the chain below and save it as a track preset/template.
 - Run `./check-install.sh` on macOS to verify which plugins are present.
 
 ## Use it

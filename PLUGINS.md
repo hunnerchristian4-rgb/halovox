@@ -1,4 +1,4 @@
-# Free plugins (official sources, AU for Logic)
+# Free plugins (official sources — install your DAW's format, see DAWS.md)
 
 | Plugin | Role | Official source |
 |---|---|---|
@@ -15,9 +15,9 @@
 | Airwindows Consolidated | Utility/DSP suite | airwindows.com |
 | Surge XT / Dexed / Cardinal / Decent Sampler / PaulXStretch | Instruments/sound design | surge-synthesizer.github.io, asb2m10.github.io/dexed, vcvrack.com/cardinal, decentsamples.com, paulnasca.com |
 
-Install AU `.component` files to `~/Library/Audio/Plug-Ins/Components/`
-(user-level, no admin needed for most), restart Logic, rescan in
-Logic Pro > Settings > Plug-in Manager if needed.
+Format by DAW: AU for Logic/GarageBand, VST3 for Ableton/FL/Reaper/Cubase/
+Studio One/Bitwig, AAX for Pro Tools (partial coverage — see DAWS.md).
+Install locations and rescan steps per DAW are in `DAWS.md` and `daws/`.
 
 Known account/admin-gated extras (optional, not required):
 Kilohearts Essentials (free account + installer) and Vital (free account
